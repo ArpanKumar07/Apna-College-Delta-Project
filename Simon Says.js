@@ -43,7 +43,7 @@ function levelUp() {
   let randColor = btns[randIdx];
   let randBtn = document.querySelector(`.${randColor}`);
   gameSeq.push(randColor);
-  console.log(gameSeq);
+  //console.log(gameSeq);
   gameFlash(randBtn);
 }
 
@@ -91,3 +91,4 @@ function reset() {
   level = 0;
   highestScore=0; 
 }
+
